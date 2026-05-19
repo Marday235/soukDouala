@@ -8,11 +8,6 @@ interface CreateListingProps {
   onSuccess: () => void;
 }
 
-const DEMO_IMAGES = [
-  'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&h=300&fit=crop',
-  'https://images.unsplash.com/photo-1596496050827-8299e0220de1?w=400&h=300&fit=crop',
-  'https://images.unsplash.com/photo-1540518614846-7eded433c457?w=400&h=300&fit=crop',
-];
 
 export function CreateListing({ onBack, onSuccess }: CreateListingProps) {
   const { currentUser } = useApp();
